@@ -1,7 +1,6 @@
 # U-HYDRA
 
 
-# U-HYDRA
 
 > **ICASSP 2027 author response.** Our detailed reply to the reviews, with a code
 > pointer for every pipeline claim, is in [REBUTTAL.md](REBUTTAL.md).
