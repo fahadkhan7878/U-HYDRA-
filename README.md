@@ -1,18 +1,22 @@
 # U-HYDRA
 
+# Author Response to ICASSP 2027 Reviews — Paper 2756
 
+**U-HYDRA: Uncertainty-Aware Multi-Hypothesis Depth Reasoning for Multi-Person Perspective Distortion Mesh Recovery**
 
-> **ICASSP 2027 author response.** Our detailed reply to the reviews, with a code
-> pointer for every pipeline claim, is in [REBUTTAL.md](REBUTTAL.md).
-
-**Uncertainty-Aware Multi-Hypothesis Depth Reasoning for Multi-Person Perspective Distortion Mesh Recovery**
-(ICASSP 2027 submission)
+This page expands the 400-word response submitted through the conference
+system. Every statement about the pipeline below points to the file in this
+repository that implements it, so that the Area Chair and reviewers can verify
+it directly. Where an analysis is still running, this is stated and the exact
+command that produces it is given; no number on this page is estimated or
+illustrative.
 
 Reviewer codes: BBAA, 3A90, 04A7, 066B, 02E2.
 
 ---
 
 ## 1. Headline claim (BBAA, 3A90, 04A7, 02E2)
+...
 
 **The reviewers are right, and we will correct the paper.**
 
