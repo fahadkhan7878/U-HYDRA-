@@ -1,14 +1,13 @@
 
 
-U-HYDRA
+# U-HYDRA
 
-ICASSP 2027 author response. Our detailed reply to the reviews, with a code pointer for every pipeline claim, is in REBUTTAL.md.
-
-
-
+> **ICASSP 2027 author response.** Our detailed reply to the reviews, with a code
+> pointer for every pipeline claim, is in [REBUTTAL.md](REBUTTAL.md).
 
 **Uncertainty-Aware Multi-Hypothesis Depth Reasoning for Multi-Person Perspective Distortion Mesh Recovery**
 (ICASSP 2027 submission)
+
 
 U-HYDRA recovers 3D human meshes from close-range monocular images. Instead of
 regressing a single root depth, a lightweight head models the log-depth of each
